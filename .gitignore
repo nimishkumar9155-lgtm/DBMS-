@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.env
+
+# MongoDB data directories (if a local dbpath is ever created in-repo)
+data/
+mongodb-data/

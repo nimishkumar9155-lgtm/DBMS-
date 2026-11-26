@@ -1,0 +1,30 @@
+{
+  "name": "digital-library-lms",
+  "version": "1.0.0",
+  "description": "Digital Library Management System - A practical, full-featured Library Management System built with Node.js, Express, and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch-path=server.js --watch-path=routes server.js",
+    "test": "node test_integration.js"
+  },
+  "keywords": [
+    "krmu-library",
+    "dbms",
+    "mongodb",
+    "nosql",
+    "express",
+    "student-project"
+  ],
+  "author": "KRMU Library",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.8",
+    "express": "^4.21.2",
+    "express-session": "^1.19.0",
+    "mongodb": "^7.7.0"
+  }
+}
